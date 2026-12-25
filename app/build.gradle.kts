@@ -17,6 +17,13 @@ android {
         versionCode = 5
         versionName = "1.1.0"
     }
+    // 發行管道：github（GitHub Releases 側載版，含手動檢查更新）／play（Google Play 版，不含自我更新）
+    // 不加 applicationIdSuffix，兩者套件名相同。
+    flavorDimensions += "distribution"
+    productFlavors {
+        create("github") { dimension = "distribution" }
+        create("play") { dimension = "distribution" }
+    }
     signingConfigs {
         create("release") {
             val sf = signProps.getProperty("storeFile") ?: System.getenv("SHARPQR_STORE_FILE")
@@ -44,7 +51,8 @@ android {
     kotlinOptions { jvmTarget = "17" }
 }
 dependencies {
-    implementation("androidx.core:core:1.15.0")
+    // androidx.core 只用於更新 APK 的 FileProvider，因此只給 github 版
+    "githubImplementation"("androidx.core:core:1.15.0")
     testImplementation("junit:junit:4.13.2")
     // 單元測試在 JVM 上使用真正的 org.json（Android 內建版本只是 stub）
     testImplementation("org.json:json:20240303")

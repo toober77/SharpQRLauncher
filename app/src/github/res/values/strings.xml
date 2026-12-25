@@ -1,0 +1,19 @@
+<resources>
+    <string name="sc_settings_short">設定與更新</string>
+    <string name="sc_settings_long">設定與更新</string>
+    <string name="settings_title">設定與更新</string>
+    <string name="section_update">版本與更新</string>
+    <string name="check_update">檢查更新</string>
+    <string name="update_checking">檢查中…</string>
+    <string name="update_latest">目前已是最新版本（%1$s）</string>
+    <string name="update_available">發現新版本 %1$s</string>
+    <string name="update_available_no_apk">發現新版本 %1$s，但找不到可下載的 APK，請到 GitHub Releases 下載。</string>
+    <string name="update_failed">檢查更新失敗，請確認網路連線後再試一次。</string>
+    <string name="download_install">下載並安裝</string>
+    <string name="update_downloading">下載中… %1$d%%</string>
+    <string name="update_downloading_unknown">下載中…</string>
+    <string name="update_downloaded">%1$s 下載完成</string>
+    <string name="update_download_failed">下載失敗，請確認網路連線後再試一次。</string>
+    <string name="update_need_install_permission">請允許「QR 掃描」安裝未知應用程式，回來後會自動開啟安裝畫面。</string>
+    <string name="update_install_failed">無法開啟安裝畫面，請到 GitHub Releases 手動下載安裝。</string>
+</resources>

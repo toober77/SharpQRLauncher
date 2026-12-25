@@ -1,9 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
 <manifest xmlns:android="http://schemas.android.com/apk/res/android">
     <uses-permission android:name="android.permission.SYSTEM_ALERT_WINDOW"/>
-    <!-- v1.1.0：只在設定頁手動「檢查更新」時使用 -->
-    <uses-permission android:name="android.permission.INTERNET"/>
-    <uses-permission android:name="android.permission.REQUEST_INSTALL_PACKAGES"/>
+    <!-- 更新相關權限與 provider 只在 github flavor 的 manifest 宣告 -->
     <queries><package android:name="jp.co.sharp.android.qrreader"/></queries>
     <application android:label="@string/app_name" android:icon="@mipmap/ic_launcher" android:roundIcon="@drawable/ic_launcher_legacy" android:allowBackup="false">
         <activity android:name=".LaunchActivity" android:exported="true"
@@ -16,16 +14,10 @@
             </intent-filter>
             <meta-data android:name="android.app.shortcuts" android:resource="@xml/shortcuts"/>
         </activity>
-        <!-- v1.1.0：設定與更新頁，只從長按選單進入，不是 LAUNCHER -->
+        <!-- 設定頁，只從長按選單進入，不是 LAUNCHER -->
         <activity android:name=".SettingsActivity" android:exported="true"
             android:label="@string/settings_title"
             android:theme="@style/Theme.Settings"/>
-        <provider android:name="androidx.core.content.FileProvider"
-            android:authorities="${applicationId}.fileprovider"
-            android:exported="false"
-            android:grantUriPermissions="true">
-            <meta-data android:name="android.support.FILE_PROVIDER_PATHS" android:resource="@xml/file_paths"/>
-        </provider>
         <receiver android:name=".QrWidgetProvider" android:exported="true" android:label="@string/widget_label">
             <intent-filter><action android:name="android.appwidget.action.APPWIDGET_UPDATE"/></intent-filter>
             <meta-data android:name="android.appwidget.provider" android:resource="@xml/qr_widget_info"/>
