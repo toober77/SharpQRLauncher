@@ -13,4 +13,31 @@
     <string name="sc_open_short">開啟 QR 掃描</string>
     <string name="sc_overlay_short">黑幕權限</string>
     <string name="sc_overlay_long">設定黑幕權限（防閃爍）</string>
+    <string name="sc_settings_short">設定與更新</string>
+    <string name="sc_settings_long">設定與更新</string>
+    <string name="settings_title">設定與更新</string>
+    <string name="section_update">版本與更新</string>
+    <string name="settings_version">目前版本：v%1$s</string>
+    <string name="check_update">檢查更新</string>
+    <string name="update_checking">檢查中…</string>
+    <string name="update_latest">目前已是最新版本（%1$s）</string>
+    <string name="update_available">發現新版本 %1$s</string>
+    <string name="update_available_no_apk">發現新版本 %1$s，但找不到可下載的 APK，請到 GitHub Releases 下載。</string>
+    <string name="update_failed">檢查更新失敗，請確認網路連線後再試一次。</string>
+    <string name="download_install">下載並安裝</string>
+    <string name="update_downloading">下載中… %1$d%%</string>
+    <string name="update_downloading_unknown">下載中…</string>
+    <string name="update_downloaded">%1$s 下載完成</string>
+    <string name="update_download_failed">下載失敗，請確認網路連線後再試一次。</string>
+    <string name="update_need_install_permission">請允許「QR 掃描」安裝未知應用程式，回來後會自動開啟安裝畫面。</string>
+    <string name="update_install_failed">無法開啟安裝畫面，請到 GitHub Releases 手動下載安裝。</string>
+    <string name="section_overlay">防閃爍黑幕</string>
+    <string name="overlay_granted">「顯示在其他應用程式上層」：已開啟。點圖示／小工具時會先蓋黑幕約 0.3 秒。</string>
+    <string name="overlay_not_granted">「顯示在其他應用程式上層」：未開啟。開啟後可避免跳轉時閃一下。</string>
+    <string name="overlay_open">前往開啟黑幕權限</string>
+    <string name="overlay_change">變更黑幕權限</string>
+    <string name="section_shortcut">直開桌面捷徑</string>
+    <string name="shortcut_desc">建立一個直接開啟 Sharp QR 的桌面捷徑，不經過本 app，可拖進資料夾。</string>
+    <string name="create_shortcut">建立直開桌面捷徑</string>
 </resources>
+

@@ -14,8 +14,8 @@ android {
         applicationId = "com.github.toober77.sharpqrlauncher"
         minSdk = 28
         targetSdk = 35
-        versionCode = 4
-        versionName = "1.0.3"
+        versionCode = 5
+        versionName = "1.1.0"
     }
     signingConfigs {
         create("release") {
@@ -32,7 +32,7 @@ android {
         release {
             isMinifyEnabled = true
             isShrinkResources = true
-            proguardFiles(getDefaultProguardFile("proguard-android-optimize.txt"))
+            proguardFiles(getDefaultProguardFile("proguard-android-optimize.txt"), "proguard-rules.pro")
             val rc = signingConfigs.getByName("release")
             if (rc.storeFile != null) signingConfig = rc
         }
@@ -42,4 +42,10 @@ android {
         targetCompatibility = JavaVersion.VERSION_17
     }
     kotlinOptions { jvmTarget = "17" }
+}
+dependencies {
+    implementation("androidx.core:core:1.15.0")
+    testImplementation("junit:junit:4.13.2")
+    // 單元測試在 JVM 上使用真正的 org.json（Android 內建版本只是 stub）
+    testImplementation("org.json:json:20240303")
 }

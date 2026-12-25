@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent" android:layout_height="match_parent"
+    android:fitsSystemWindows="true" android:fillViewport="true">
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:orientation="vertical" android:padding="20dp">
+
+        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+            android:text="@string/settings_title" android:textSize="24sp" android:textStyle="bold"
+            android:paddingBottom="16dp"/>
+
+        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+            android:text="@string/section_update" android:textSize="18sp" android:textStyle="bold"/>
+        <TextView android:id="@+id/version_text" android:layout_width="wrap_content" android:layout_height="wrap_content"
+            android:textSize="15sp" android:paddingTop="6dp"/>
+        <Button android:id="@+id/check_btn" android:layout_width="wrap_content" android:layout_height="wrap_content"
+            android:text="@string/check_update" android:layout_marginTop="8dp"/>
+        <TextView android:id="@+id/status_text" android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:textSize="15sp" android:paddingTop="4dp"/>
+        <ProgressBar android:id="@+id/progress" style="?android:attr/progressBarStyleHorizontal"
+            android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:max="100" android:visibility="gone"/>
+        <TextView android:id="@+id/notes_text" android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:textSize="14sp" android:paddingTop="6dp" android:visibility="gone" android:textIsSelectable="true"/>
+        <Button android:id="@+id/install_btn" android:layout_width="wrap_content" android:layout_height="wrap_content"
+            android:text="@string/download_install" android:visibility="gone"/>
+
+        <View android:layout_width="match_parent" android:layout_height="1dp"
+            android:background="#33888888" android:layout_marginTop="20dp" android:layout_marginBottom="16dp"/>
+
+        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+            android:text="@string/section_overlay" android:textSize="18sp" android:textStyle="bold"/>
+        <TextView android:id="@+id/overlay_status" android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:textSize="15sp" android:paddingTop="6dp"/>
+        <Button android:id="@+id/overlay_btn" android:layout_width="wrap_content" android:layout_height="wrap_content"
+            android:layout_marginTop="8dp"/>
+
+        <View android:layout_width="match_parent" android:layout_height="1dp"
+            android:background="#33888888" android:layout_marginTop="20dp" android:layout_marginBottom="16dp"/>
+
+        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+            android:text="@string/section_shortcut" android:textSize="18sp" android:textStyle="bold"/>
+        <TextView android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:text="@string/shortcut_desc" android:textSize="15sp" android:paddingTop="6dp"/>
+        <Button android:id="@+id/pin_btn" android:layout_width="wrap_content" android:layout_height="wrap_content"
+            android:text="@string/create_shortcut" android:layout_marginTop="8dp"/>
+    </LinearLayout>
+</ScrollView>
